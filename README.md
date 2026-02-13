@@ -1,2 +1,2 @@
-# customer-service
-Hotel Reservation System- customer-service
+# notification-service
+Hotel Reservation System- notification-service
